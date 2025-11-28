@@ -1,0 +1,6 @@
+@HMACDemo_HostAddress = http://localhost:5233
+
+GET {{HMACDemo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

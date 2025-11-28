@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="HMACDemo.Client/HMACDemo.Client.csproj" />
+  <Project Path="HMACDemo/HMACDemo.csproj" />
+</Solution>
